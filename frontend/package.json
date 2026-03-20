@@ -1,0 +1,12 @@
+{
+  "name": "canva-poc-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Canva API POC",
+  "scripts": {
+    "start": "python3 -m http.server 8080 --directory public",
+    "serve": "npx http-server public -p 8080 -o"
+  },
+  "keywords": ["canva", "api", "frontend"],
+  "author": "Synetrix",
+  "license": "MIT"
+}

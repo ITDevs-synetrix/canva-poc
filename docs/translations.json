@@ -1,0 +1,209 @@
+{
+  "strings": [
+    {
+      "key": "app.title",
+      "value": "Canva POC",
+      "context": "Application title displayed in header"
+    },
+    {
+      "key": "auth.login_button",
+      "value": "Connect to Canva",
+      "context": "Button text for initiating OAuth login"
+    },
+    {
+      "key": "auth.logout_button",
+      "value": "Logout",
+      "context": "Button text for logging out"
+    },
+    {
+      "key": "auth.welcome_title",
+      "value": "Welcome to Canva API POC",
+      "context": "Welcome screen title"
+    },
+    {
+      "key": "auth.welcome_description",
+      "value": "Connect your Canva account to access your designs and templates",
+      "context": "Welcome screen description"
+    },
+    {
+      "key": "tabs.designs",
+      "value": "My Designs",
+      "context": "Tab label for designs section"
+    },
+    {
+      "key": "tabs.templates",
+      "value": "Brand Templates",
+      "context": "Tab label for templates section"
+    },
+    {
+      "key": "tabs.autofill",
+      "value": "Autofill",
+      "context": "Tab label for autofill section"
+    },
+    {
+      "key": "tabs.export",
+      "value": "Export",
+      "context": "Tab label for export section"
+    },
+    {
+      "key": "designs.title",
+      "value": "My Designs",
+      "context": "Heading for designs list"
+    },
+    {
+      "key": "designs.refresh",
+      "value": "Refresh",
+      "context": "Button to reload designs list"
+    },
+    {
+      "key": "designs.edit_in_canva",
+      "value": "Edit in Canva",
+      "context": "Button to open design in Canva editor"
+    },
+    {
+      "key": "designs.empty",
+      "value": "No designs found",
+      "context": "Message when user has no designs"
+    },
+    {
+      "key": "templates.title",
+      "value": "Brand Templates",
+      "context": "Heading for templates list"
+    },
+    {
+      "key": "templates.use_autofill",
+      "value": "Use for Autofill",
+      "context": "Button to select template for autofill"
+    },
+    {
+      "key": "autofill.title",
+      "value": "Autofill Design",
+      "context": "Heading for autofill section"
+    },
+    {
+      "key": "autofill.description",
+      "value": "Create personalized designs from brand templates",
+      "context": "Description of autofill feature"
+    },
+    {
+      "key": "autofill.select_template",
+      "value": "Select Template:",
+      "context": "Label for template dropdown"
+    },
+    {
+      "key": "autofill.create_button",
+      "value": "Create Design",
+      "context": "Button to start autofill process"
+    },
+    {
+      "key": "autofill.fields_title",
+      "value": "Autofill Fields:",
+      "context": "Heading for autofill input fields"
+    },
+    {
+      "key": "autofill.no_fields",
+      "value": "This template has no autofill fields.",
+      "context": "Message when template has no autofill fields"
+    },
+    {
+      "key": "autofill.status.creating",
+      "value": "Creating autofill job...",
+      "context": "Status message during job creation"
+    },
+    {
+      "key": "autofill.status.waiting",
+      "value": "Waiting for design to be created...",
+      "context": "Status message while polling job"
+    },
+    {
+      "key": "autofill.status.success",
+      "value": "Design created successfully!",
+      "context": "Success message"
+    },
+    {
+      "key": "autofill.open_in_canva",
+      "value": "Open in Canva",
+      "context": "Link to open created design"
+    },
+    {
+      "key": "export.title",
+      "value": "Export Design",
+      "context": "Heading for export section"
+    },
+    {
+      "key": "export.description",
+      "value": "Download your designs in various formats",
+      "context": "Description of export feature"
+    },
+    {
+      "key": "export.select_design",
+      "value": "Select Design:",
+      "context": "Label for design dropdown"
+    },
+    {
+      "key": "export.format_label",
+      "value": "Format:",
+      "context": "Label for format dropdown"
+    },
+    {
+      "key": "export.button",
+      "value": "Export Design",
+      "context": "Button to start export process"
+    },
+    {
+      "key": "export.status.creating",
+      "value": "Creating export job...",
+      "context": "Status message during export creation"
+    },
+    {
+      "key": "export.status.exporting",
+      "value": "Exporting design...",
+      "context": "Status message during export"
+    },
+    {
+      "key": "export.status.success",
+      "value": "Export completed successfully!",
+      "context": "Success message"
+    },
+    {
+      "key": "export.download",
+      "value": "Download",
+      "context": "Button to download exported file"
+    },
+    {
+      "key": "common.select_placeholder",
+      "value": "-- Select --",
+      "context": "Placeholder for dropdown selections"
+    },
+    {
+      "key": "common.loading",
+      "value": "Loading...",
+      "context": "Loading indicator text"
+    },
+    {
+      "key": "errors.auth_failed",
+      "value": "Authentication failed",
+      "context": "Error message for authentication failure"
+    },
+    {
+      "key": "errors.load_designs_failed",
+      "value": "Failed to load designs",
+      "context": "Error message when designs fail to load"
+    },
+    {
+      "key": "errors.load_templates_failed",
+      "value": "Failed to load templates",
+      "context": "Error message when templates fail to load"
+    },
+    {
+      "key": "errors.autofill_failed",
+      "value": "Failed to create autofill",
+      "context": "Error message for autofill failure"
+    },
+    {
+      "key": "errors.export_failed",
+      "value": "Failed to export design",
+      "context": "Error message for export failure"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canva POC - Integration Demo</title>
+    <link rel="stylesheet" href="src/styles/main.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+                <h1>Canva API POC</h1>
+                <div class="auth-section">
+                    <div id="auth-status"></div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="container">
+            <!-- Login Section -->
+            <div id="login-section" class="section">
+                <div class="card centered">
+                    <h2>Welcome to Canva API POC</h2>
+                    <p>Connect your Canva account to access your designs and templates</p>
+                    <button id="login-btn" class="btn btn-primary">Connect to Canva</button>
+                </div>
+            </div>
+
+            <!-- Dashboard Section -->
+            <div id="dashboard-section" class="section hidden">
+                <!-- Navigation Tabs -->
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="designs">My Designs</button>
+                    <button class="tab-btn" data-tab="templates">Brand Templates</button>
+                    <button class="tab-btn" data-tab="autofill">Autofill</button>
+                    <button class="tab-btn" data-tab="export">Export</button>
+                </div>
+
+                <!-- Designs Tab -->
+                <div id="designs-tab" class="tab-content active">
+                    <div class="card">
+                        <div class="card-header">
+                            <h2>My Designs</h2>
+                            <button id="refresh-designs" class="btn btn-secondary">Refresh</button>
+                        </div>
+                        <div id="designs-list" class="items-grid"></div>
+                    </div>
+                </div>
+
+                <!-- Templates Tab -->
+                <div id="templates-tab" class="tab-content">
+                    <div class="card">
+                        <div class="card-header">
+                            <h2>Brand Templates</h2>
+                            <button id="refresh-templates" class="btn btn-secondary">Refresh</button>
+                        </div>
+                        <div id="templates-list" class="items-grid"></div>
+                    </div>
+                </div>
+
+                <!-- Autofill Tab -->
+                <div id="autofill-tab" class="tab-content">
+                    <div class="card">
+                        <h2>Autofill Design</h2>
+                        <p>Create personalized designs from brand templates</p>
+
+                        <div class="form-group">
+                            <label>Select Template:</label>
+                            <select id="autofill-template-select" class="input">
+                                <option value="">-- Select a template --</option>
+                            </select>
+                        </div>
+
+                        <div id="autofill-fields"></div>
+
+                        <button id="create-autofill" class="btn btn-primary" disabled>Create Design</button>
+
+                        <div id="autofill-status" class="status-section"></div>
+                    </div>
+                </div>
+
+                <!-- Export Tab -->
+                <div id="export-tab" class="tab-content">
+                    <div class="card">
+                        <h2>Export Design</h2>
+                        <p>Download your designs in various formats</p>
+
+                        <div class="form-group">
+                            <label>Select Design:</label>
+                            <select id="export-design-select" class="input">
+                                <option value="">-- Select a design --</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Format:</label>
+                            <select id="export-format" class="input">
+                                <option value="pdf">PDF</option>
+                                <option value="png">PNG</option>
+                                <option value="jpg">JPG</option>
+                                <option value="pptx">PowerPoint</option>
+                                <option value="gif">GIF</option>
+                                <option value="mp4">MP4 (Video)</option>
+                            </select>
+                        </div>
+
+                        <button id="create-export" class="btn btn-primary">Export Design</button>
+
+                        <div id="export-status" class="status-section"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Loading Overlay -->
+        <div id="loading-overlay" class="loading-overlay hidden">
+            <div class="spinner"></div>
+        </div>
+
+        <!-- Toast Notifications -->
+        <div id="toast-container" class="toast-container"></div>
+    </div>
+
+    <script src="src/utils/api.js"></script>
+    <script src="src/utils/ui.js"></script>
+    <script src="src/components/app.js"></script>
+</body>
+</html>
